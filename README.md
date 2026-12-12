@@ -32,4 +32,18 @@ ESP32C3-SuperMini pong!, using 3 buttons and a 0.96" OLED
 6. Press RST on ESP32C3-SuperMini
 7. GOOD LUCK!
 
+# pcb
 
+- I also created a PCB for this, using KiCad 9.0
+
+## Schematics
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5d3a9040-6876-4ec4-a033-dac43ae78c9d" />
+
+## PCB layout
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/283460d3-eee3-4df6-b28e-94a22a855ad8" />
+
+## 3D view
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/7638e6dd-a9bc-4961-8a0f-50652f91684e" />
+
+
+  
