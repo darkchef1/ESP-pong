@@ -25,7 +25,7 @@ ESP32C3-SuperMini pong!, using 3 buttons and a 0.96" OLED
 1. Open ArduinoIDE, connect your ESP32C3-SuperMini to your computer and select it
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/b1b1124c-80a4-4dc7-b292-0b9ea142405c" />
 
-2. Paste the code
+2. [Paste the code](https://github.com/darkchef1/ESP-pong/blob/main/Code.cpp)
 3. Verify and upload
 4. Disconnect your ESP32C3-Supermini from computer and connect everything
 5. Connect to computer again
