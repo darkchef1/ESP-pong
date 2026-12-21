@@ -12,12 +12,11 @@ ESP32C3-SuperMini pong!, using 3 buttons and a 0.96" OLED
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d5323507-974e-44e2-afc3-8480d87a4f6e" />
 
 ## Bill of Materials (BOM)
-1x ESP32C3 SuperMini
-
-1x 0.96" OLED
-
-3x buttons
-
+| Item | Reference | Qty | Value | Description | Package / Footprint | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | U1 | 1 | ESP32-C3 SuperMini | ESP32-C3 Wi-Fi + BLE microcontroller development board (USB-C) | Module (16-pin, 2.54mm pitch) | 3.3V logic |
+| 2 | DS1 | 1 | 0.96" OLED (SSD1306) | 0.96" 128x64 I2C OLED display module | 4-pin header (2.54mm pitch) | VCC, GND, SCL, SDA (3.3V) |
+| 3 | SW1, SW2, SW3 | 3 | Tactile Push Button | Momentary SPST push button switch | Through-hole / SMD (6x6mm typical) | Use internal pull-ups or external 10k resistors |
 ## pinout
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e1560a31-4925-403b-84dd-58077cf8443a" />
 
