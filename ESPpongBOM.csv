@@ -1,0 +1,4 @@
+Item,Reference,Qty,Value,Description,Package / Footprint,Notes
+1,U1,1,ESP32-C3 SuperMini,ESP32-C3 Wi-Fi + BLE microcontroller development board (USB-C),"Module (16-pin, 2.54mm pitch)",3.3V logic
+2,DS1,1,"0.96"" OLED (SSD1306)","0.96"" 128x64 I2C OLED display module",4-pin header (2.54mm pitch),"VCC, GND, SCL, SDA (3.3V)"
+3,"SW1, SW2, SW3",3,Tactile Push Button,Momentary SPST push button switch,Through-hole / SMD (6x6mm typical),Use internal pull-ups or external 10k resistors
