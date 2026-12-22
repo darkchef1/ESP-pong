@@ -20,6 +20,11 @@ ESP32C3-SuperMini pong!, using 3 buttons and a 0.96" OLED
 ## pinout
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e1560a31-4925-403b-84dd-58077cf8443a" />
 
+## Demmo
+https://github.com/user-attachments/assets/be94412f-30f3-4066-a3b6-9a4a12d06a6b
+
+
+
 ## How to build?
 1. Open ArduinoIDE, connect your ESP32C3-SuperMini to your computer and select it
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/b1b1124c-80a4-4dc7-b292-0b9ea142405c" />
