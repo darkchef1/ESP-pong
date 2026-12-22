@@ -20,7 +20,7 @@ ESP32C3-SuperMini pong!, using 3 buttons and a 0.96" OLED
 ## pinout
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e1560a31-4925-403b-84dd-58077cf8443a" />
 
-## Demmo
+## [Demmo](https://github.com/darkchef1/ESP-pong/blob/main/ESPpongmp4.mp4) (press for video file)
 https://github.com/user-attachments/assets/be94412f-30f3-4066-a3b6-9a4a12d06a6b
 
 
